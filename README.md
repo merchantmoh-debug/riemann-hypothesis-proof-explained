@@ -84,6 +84,16 @@ The linked passages are in Zhou Ziheng, Demetri Terzopoulos and Ying Nian Wu’s
 
 </details>
 
+## How I reconstructed the argument
+
+**The Lean source was the primary reference throughout Volume I.** I worked directly from the statements and proofs in [a fixed revision of the compact edition](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src). I used the companion accounts to locate arguments, compare explanations and follow calculations across different presentations. Where the accounts differed, I went back to the formal source to check which assumptions the proof used and where it used them.
+
+With Codex, I indexed **2,621 Lean declarations** and mapped corresponding passages across editions. I organized the mathematics into **119 arguments** for Volume I. For each one, I recorded a derivation and traced its prerequisites back to the mathematical results accepted as foundations for the book. The review covered **550 links** between arguments.
+
+Could another reader recover the reasoning from those records? A separate Codex agent had access to the research notes and source texts, without the original research conversation. It traced six key connections in both directions, from assumptions to conclusions and back. The exercise passed after one focused clarification. A later, separate check tested whether a reader could recover a corrected calculation from the manuscript pages alone.
+
+**I did not independently recompile the upstream Lean project.** A fresh build would test whether Lean accepts the formal proof in that environment. The reconstruction addressed a different question. Can a reader explain why a particular step works and identify what breaks when an assumption changes?
+
 ## Where to begin
 
 | If you want to… | Start here |
@@ -92,7 +102,7 @@ The linked passages are in Zhou Ziheng, Demetri Terzopoulos and Ying Nian Wu’s
 | Start with school mathematics | Pages 1–147. Chapters 1–15 take you from counting primes to the contradiction. |
 | Find the derivation behind a step | Pages 149–152. The four-page guide connects the questions to the proofs. |
 | Check the exact theorem | Page 153, Theorem 16.1, and the [formal statements](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Statements.lean). Chapters 536–540 prove the equivalence with ordinary prime counting for zeta. |
-| Trace the sources | Pages 2 and 1,844. I read the formal text without running a separate Lean build. |
+| Trace the sources | See [how I reconstructed the argument](#how-i-reconstructed-the-argument) and the source notes on pages 2 and 1,844. |
 
 ## A gift to anyone who wants to understand
 
